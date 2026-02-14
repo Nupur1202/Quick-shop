@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/25315762/README.md)
 # FreshMarket - Grocery Store Website
 
 A modern, responsive grocery store website built with HTML, CSS, and JavaScript.
